@@ -8,6 +8,11 @@ RUN apk add bash
 
 RUN npm install -g pnpm
 
+ENV PNPM_HOME="/pnpm"
+ENV PATH="$PNPM_HOME:$PATH"
+
+RUN mkdir -p $(pnpm store path)
+
 COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
 
 WORKDIR /src
