@@ -1,2 +1,3 @@
-dist
+output
+pnpm-store
 project-build.sh
