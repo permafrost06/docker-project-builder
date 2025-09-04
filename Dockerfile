@@ -1,0 +1,18 @@
+# Stage 1: git checkout
+FROM php:cli-alpine
+
+RUN apk add git
+RUN apk add nodejs
+RUN apk add npm
+RUN apk add bash
+
+RUN npm install -g pnpm
+
+COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
+
+WORKDIR /src
+
+COPY build.sh /usr/local/bin/build.sh
+RUN chmod +x /usr/local/bin/build.sh
+
+ENTRYPOINT ["build.sh"]
