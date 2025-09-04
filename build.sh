@@ -16,11 +16,9 @@ git clone "$REPO_URL" repo
 cd repo
 git checkout "$BRANCH"
 
-echo ">>> Installing JS deps (pnpm install) ..."
-pnpm install
-
-echo ">>> Running export ..."
-pnpm run export
+# Run the baked-in project build script
+echo ">>> Running project-build.sh ..."
+/usr/local/bin/project-build.sh
 
 echo ">>> Checking and copying zip files ..."
 mkdir -p "$OUTPUT"
