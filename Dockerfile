@@ -18,7 +18,6 @@ COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
 WORKDIR /src
 
 COPY build.sh /usr/local/bin/build.sh
-COPY project-build.sh /usr/local/bin/project-build.sh
 
 RUN chmod +x /usr/local/bin/build.sh /usr/local/bin/project-build.sh
 
