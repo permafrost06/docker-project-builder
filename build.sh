@@ -35,3 +35,4 @@ done
 echo ">>> Done! Output written to $OUTPUT/"
 ls -lh "$OUTPUT"
 
+chown -R 1000:1000 /output
