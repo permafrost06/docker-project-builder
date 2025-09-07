@@ -19,6 +19,6 @@ WORKDIR /src
 
 COPY build.sh /usr/local/bin/build.sh
 
-RUN chmod +x /usr/local/bin/build.sh /usr/local/bin/project-build.sh
+RUN chmod +x /usr/local/bin/build.sh
 
 ENTRYPOINT ["build.sh"]

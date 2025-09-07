@@ -18,6 +18,7 @@ git checkout "$BRANCH"
 
 # Run the baked-in project build script
 echo ">>> Running project-build.sh ..."
+chmod +x /usr/local/bin/project-build.sh
 /usr/local/bin/project-build.sh
 
 echo ">>> Checking and copying zip files ..."
